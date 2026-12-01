@@ -16,11 +16,11 @@
 
 ## Skills
 
-**Languages:** C#, Java, JavaScript, Python, PHP, C, C++, SQL
-**Backend:** ASP.NET Core (Web API and MVC), Entity Framework Core, Identity and JWT, AutoMapper, Swagger
-**Data:** SQL Server, MySQL, Redis
-**Frontend:** HTML, CSS, JavaScript, React
-**Tools:** Git, GitHub, Visual Studio, Stripe API
+- **Languages:** C#, Java, JavaScript, Python, PHP, C, C++, SQL
+- **Backend:** ASP.NET Core (Web API and MVC), Entity Framework Core, Identity and JWT, AutoMapper, Swagger
+- **Data:** SQL Server, MySQL, Redis
+- **Frontend:** HTML, CSS, JavaScript, React
+- **Tools:** Git, GitHub, Visual Studio, Stripe API
 
 ## Contact
 
